@@ -1,0 +1,2 @@
+class CameraDummyLeft extends CameraDummy {
+}

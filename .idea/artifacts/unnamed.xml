@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="unnamed">
+    <output-path>$PROJECT_DIR$/../../../Games/Pet Soccer</output-path>
+    <root id="archive" name="code.pak">
+      <element id="module-output" name="PetSoccerDecompile" />
+    </root>
+  </artifact>
+</component>
